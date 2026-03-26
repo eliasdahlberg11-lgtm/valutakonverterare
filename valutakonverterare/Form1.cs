@@ -14,30 +14,42 @@ namespace valutakonverterare
         double kurs1 = 0;
         double kurs2 = 0;
 
+        private void visaBild1()
+        {
+            pictureBox1.Visible = true;
+        }
+
+        private void visaBild2()
+        {
+            pictureBox2.Visible = true; 
+        }
+        
+
+
         private void comboBox1_SelectedIndexChanged(object sender, EventArgs e)
         {
             if (comboBox1.SelectedItem.ToString() == "EUR")
             {
                 kurs1 = EUR;
-                pictureBox1.Visible = true;
+                visaBild1();
                 pictureBox1.Image = Properties.Resources.eur;
             }
             else if (comboBox1.SelectedItem.ToString() == "SEK")
             {
                 kurs1 = SEK;
-                pictureBox1.Visible = true;
+                visaBild1();
                 pictureBox1.Image = Properties.Resources.sek;
             }
             else if (comboBox1.SelectedItem.ToString() == "GBP")
             {
                 kurs1 = GBP;
-                pictureBox1.Visible = true;
+                visaBild1();
                 pictureBox1.Image = Properties.Resources.gbp;
             }
             else if (comboBox1.SelectedItem.ToString() == "USD")
             {
                 kurs1 = USD;
-                pictureBox1.Visible = true;
+                visaBild1();
                 pictureBox1.Image = Properties.Resources.usd;
             }
         }
@@ -47,25 +59,25 @@ namespace valutakonverterare
             if (comboBox2.SelectedItem.ToString() == "EUR")
             {
                 kurs2 = EUR;
-                pictureBox2.Visible = true;
+                visaBild2();
                 pictureBox2.Image = Properties.Resources.eur;
             }
             else if (comboBox2.SelectedItem.ToString() == "SEK")
             {
                 kurs2 = SEK;
-                pictureBox2.Visible = true;
+                visaBild2();
                 pictureBox2.Image = Properties.Resources.sek;
             }
             else if (comboBox2.SelectedItem.ToString() == "GBP")
             {
                 kurs2 = GBP;
-                pictureBox2.Visible = true;
+                visaBild2();
                 pictureBox2.Image = Properties.Resources.gbp;
             }
             else if (comboBox2.SelectedItem.ToString() == "USD")
             {
                 kurs2 = USD;
-                pictureBox2.Visible = true;
+                visaBild2();
                 pictureBox2.Image = Properties.Resources.usd;
             }
 
